@@ -20,7 +20,6 @@ PhD in Mathematics, Lomonosov Moscow State University
 
 ### Spectroscopic Tomography of Anisotropic Cosmic Birefringence and Ultralight Axions with Planck PR4 and DESI DR1
 **S. Zhulin** (2027) · *34 pages, 5 figures, 6 tables*  
-**S. Zhulin** (2027) · *34 pages, 5 figures, 6 tables*  
 [Code (`cb-desi-pr4`)](https://github.com/zstep-84/cb-desi-pr4) · [Zenodo Archive (`10.5281/zenodo.25864958`)](https://doi.org/10.5281/zenodo.25864958)
 
 * **Tomographic measurement & lensing anchor:** Spectroscopic redshift-tomographic measurement of the birefringence–galaxy cross-spectrum *C<sub>L</sub><sup>βg</sup>*(*z<sub>s</sub>*) over 2 ≤ *L* ≤ 191, pairing 353 GHz-cleaned *Planck* PR4 (`NPIPE`) cross-split (1 × 2) and `SEVEM` reconstructions with 4,208,587 *DESI* DR1 (`iron/LSScats/v1.5`) galaxies and quasars across six disjoint redshift shells (0.10 ≤ *z* < 2.10), with linear galaxy bias anchored empirically to *Planck* PR4 CMB lensing (*C<sub>L</sub><sup>gκ</sup>* detected at +7.9σ to +11.8σ per shell).
